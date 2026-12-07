@@ -1,6 +1,6 @@
 {
   "name": "dsh-supplier-reconciler",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "供应商对账差异标记 — 导入送货单、发票、采购订单三组数据，按单号精确匹配，单号缺失时按供应商+金额+日期模糊匹配，自动输出漏发票、金额差异、日期延迟、数量差异清单，对得上的自动过。",
   "author": "liuhange789",
   "license": "MIT",
