@@ -27,10 +27,5 @@ jobs:
       - name: Test
         run: npm test
 
-      - name: Pack
-        run: |
-          mkdir -p dist
-          npm pack --pack-destination dist
-
       - name: Publish with OIDC trusted publisher
-        run: npm publish dist/*.tgz --access public --provenance --ignore-scripts
+        run: npm publish --access public --provenance --ignore-scripts
