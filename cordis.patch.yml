@@ -1,0 +1,4 @@
+# Cordis Framework Patch Declaration for dsh-supplier-reconciler
+- insert:
+    - id: "dsh-supplier-reconciler"
+      name: "dsh-supplier-reconciler"
